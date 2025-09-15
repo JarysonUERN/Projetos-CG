@@ -1,0 +1,1 @@
+g++ -fdiagnostics-color=always -g "C:\Projetos CG\QUESTAOB/main_retas.cpp" -o "C:\Projetos CG\QUESTAOB/main_retas.exe" -IC:/msys64/mingw64/include -LC:/msys64/mingw64/lib -lfreeglut -lopengl32 -lglu32
