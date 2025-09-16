@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build main.cpp",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "QUESTAOA/main.cpp",
+                "-o",
+                "QUESTAOA/main.exe",
+                "-lglut",
+                "-lGLU",
+                "-lOpenGL32"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "detail": "Compila o main.cpp usando g++ e GLUT"
+        }
+    ]
+}
